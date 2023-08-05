@@ -1,9 +1,9 @@
-## Tools:
+## Tools
 [AtomENCD, ACBEditor, PES Sound File (Optional)](https://cdn.discordapp.com/attachments/878469784814096417/1137319474803003392/Tools.7z)
 
 [unrealpak](https://cdn.discordapp.com/attachments/901222048288882749/1122762172171309146/unrealpak.7z)
 
-## Guide:
+## Guide
 1. With umodel extract the BGM packages from: “Game\Sound\CueSheet\BGM” to a folder;
 1. Then copy BGM.awb located on “RomFS\Project\Content\Sound\Stream” to the same folder you extracted the packages;
 1. You should now have a folder with BGM.uasset, BGM.uexp and BGM.awb inside;
