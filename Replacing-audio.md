@@ -3,6 +3,10 @@
 
 [unrealpak](https://cdn.discordapp.com/attachments/901222048288882749/1122762172171309146/unrealpak.7z)
 
+Umodel
+
+AES key: 0x5B23532568E0C4E82F4ABC7B22BCAC3599006FD106D9CD8AACD1BD4393FFDC61
+
 ## Guide
 1. With umodel extract the BGM packages from: “Game\Sound\CueSheet\BGM” to a folder;
 1. Then copy BGM.awb located on “RomFS\Project\Content\Sound\Stream” to the same folder you extracted the packages;
