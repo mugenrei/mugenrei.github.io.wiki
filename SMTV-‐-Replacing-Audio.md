@@ -3,9 +3,11 @@
 
 [unrealpak](https://cdn.discordapp.com/attachments/901222048288882749/1122762172171309146/unrealpak.7z)
 
-Umodel
+[Unreal Model Viewer](https://www.gildor.org/en/projects/umodel#files)
 
 AES key: 0x5B23532568E0C4E82F4ABC7B22BCAC3599006FD106D9CD8AACD1BD4393FFDC61
+
+[Foobar's vgmstream component (Optional)](https://github.com/vgmstream/vgmstream/releases)
 
 ## Guide
 1. With `umodel` extract the BGM packages from: `Game\Sound\CueSheet\BGM` to a folder;
@@ -16,6 +18,7 @@ AES key: 0x5B23532568E0C4E82F4ABC7B22BCAC3599006FD106D9CD8AACD1BD4393FFDC61
 1. Go to `file > save as…` and save as `BGM.acb`;
 1. Now drag and drop `BGM.acb` on `ACBEditor.exe`;
 1. A folder should be created with adx files, these are the sound files;
+    * Use `Foobar2000` with the `vgmstream` component to be able to open adx files and listen them, otherwise use `PES Sound` to convert them to wav, if you want to listen them that way.
 1. Now you can grab any music you may have on your computer, cut it, edit then save as wav;
 1. Open `AtomENCD.exe`, load the file then change the settings, activate loop if you want your music to loop, `PES Sound` can do the same except for custom loop, by default it will loop the music when the music ends but if you want a custom loop:
     * You can use `Audacity` to get the loop timings;
