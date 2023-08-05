@@ -26,7 +26,7 @@ AES key: 0x5B23532568E0C4E82F4ABC7B22BCAC3599006FD106D9CD8AACD1BD4393FFDC61
     * Close `Audacity`.
 1. You can then change any settings* you want on `AtomENCD` except "Codec";
 1. Now name your file the same as the file you want replaced and replace it*;
-    * Before doing so notice the file size of your music or voice file vs the game music you want replaced, I personally got issues (mainly with voice files can't remember if I got with music) on the past by using files bigger than the one I'm replacing, if you file is bigger you can change the settings on AtomENCD to reduce bitrate (to like 44000 or 32000), unless you go crazy low on bitrate you won't notice difference, or you can play with the quality settings.
+    >*Before doing so notice the file size of your music or voice file vs the game music you want replaced, I personally got issues (mainly with voice files can't remember if I got with music) on the past by using files bigger than the one I'm replacing, if you file is bigger you can change the settings on AtomENCD to reduce bitrate (to like 44000 or 32000), unless you go crazy low on bitrate you won't notice difference, or you can play with the quality settings.
 1. Now drag the BGM folder to `ACBEditor.exe`;
 1. Now open `BGM.acb` and `BGM.uexp` with HxD;
 1. On the `.acb` file do a `Ctrl+A` and copy;
