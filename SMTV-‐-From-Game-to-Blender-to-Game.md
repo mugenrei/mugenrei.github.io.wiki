@@ -143,7 +143,7 @@
 
 ---
 
-### Step 10: Package and Install Mod
+### Step 11: Package and Install Mod
 
 1. Drag the mod's **exahero folder** to **unrealpak's BAT**.
 
