@@ -77,9 +77,22 @@
 ### Step 5: Editing Mesh in Blender
 
 1. Select the mesh inside the armature and enter **edit mode**.
-2. **Do some edits**, you can just move some vertexes or you can enter Blender's sculpt mode tab and give that a go.
+2. **Do some edits**, you can just move some vertexes.
 
 ![Dummy Edit](https://user-images.githubusercontent.com/31487005/192072423-72e30c62-483e-42cb-a140-beab25b5910e.png)
+
+3. Or you can enter Blender's sculpt mode tab and give that a go.
+4. Enter **Sculpting tab**[1], then expand your **Armature Object**[2], **select the Mesh**[3] and enter **Sculpt Mode[4]**.
+
+![Sculpt Mode](https://github.com/mugenrei/mugenrei.github.io/assets/31487005/58767284-40a4-4f6e-a321-a745eabb1d4e)
+
+5. After that you can enable **symmetry mirror to aid you**[1], then you can change your **brush options**[2] or select a **different mode**[3].
+
+![Sculpt Settings](https://github.com/mugenrei/mugenrei.github.io/assets/31487005/a4103f6b-657b-4ba0-9311-fffcdb2e2f2a)
+
+6. Then **brush your model**! You can use this to maybe **improve that female model**, or to do **Giga Chadhobino**!
+
+![Brushing](https://github.com/mugenrei/mugenrei.github.io/assets/31487005/7a9c6bc6-9e56-4196-a3d0-f991246cbda4)
 
 ---
 
