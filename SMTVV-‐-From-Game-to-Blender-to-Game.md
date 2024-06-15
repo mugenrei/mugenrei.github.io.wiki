@@ -199,7 +199,7 @@
 8. Close the `SK_pla603` window.
 
 ## Step 9.2: Setting up the Physics Asset (Fix camera jamming into the body)
-
+- This is the values for the Hero, Pla603, for other characters: [Learn how to get them.](https://github.com/mugenrei/mugenrei.github.io/wiki/SMTVV-%E2%80%90-Making-the-character's-PhAT)
 1. On the **Mesh Folder** rename `SK_pla603_PhysicsAsset` to `SK_pla603_PhAT` and double click it.
 2. In the `Skeleton Tree` side bar, select any bone, press `CTRL + A` and unselect the `b_pelvis` bone.
 3. Right click the selection and select `Delete`.
@@ -209,8 +209,8 @@
     - Under **Body Setup** expand **Primitives**, **Capsules** and **0**:
         - Set the X on Center to `-10`
         - Set the Y on Center to `90`
-        - Set the **Radius** to 70
-        - Set the **Length** to 70
+        - Set the **Radius** to `70`
+        - Set the **Length** to `70`
 5. Close the `SK_pla603_PhAT` window.
 
 3. Go to `File > Cook Content for Windows`.
