@@ -1,3 +1,10 @@
+## Setup
+- UE 4.27
+- Kawaii Physics plugin, [this release](https://github.com/pafuhana1213/KawaiiPhysics/releases/tag/20221203-v1.10.0).
+- Knowledge in model and animation modding.
+
+## Process
+
 1. Create a Anim Blueprint for your Model.
 ![UE4Editor_wT6hgZwkoq](https://github.com/user-attachments/assets/ab20f323-7ba8-4ea8-bbb8-922c3569d23b)
 
@@ -39,7 +46,7 @@
 
 15. Press compile and that's it!
 
-Extras:
+## Extras
 
 - You can go crazy and add all the applicable bones to the same blueprint!
 ![UE4Editor_8K3ehffM4F](https://github.com/user-attachments/assets/7c8e310f-5bb9-4096-9062-5437262bc992)
