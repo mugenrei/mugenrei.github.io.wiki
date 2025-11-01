@@ -2,7 +2,7 @@
 
 - Unreal Engine 4.27, you can get it on the [Unreal Engine Downloader Launcher](https://store.epicgames.com/en-US/download).
     - Tip: You can install to any folder, create a shortcut to the UE4Editor.exe then remove the launcher later.
-- [Blender](https://www.blender.org/download/), I've used [Version 3.6](https://download.blender.org/release/Blender3.6/blender-3.6.9-windows-x64.msi).
+- [Blender](https://www.blender.org/download/), I've used [Version 3.6](https://download.blender.org/release/Blender3.6/blender-3.6.9-windows-x64.msi). **The addon for PSK doesn't work on 4.0+.**
 - [UModel](https://www.gildor.org/en/projects/umodel#files).
     - IF ON SWITCH: [This executable can extract SMTVV's UI textures, you won't be doing that in the guide, but keep it in mind.](https://github.com/mugenrei/mods/blob/main/tools/umodel_smt5.exe).
     - IF ON SWITCH: If you want to have it, put on the folder you extracted UModel alongside the default exe.
