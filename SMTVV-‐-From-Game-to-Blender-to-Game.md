@@ -89,7 +89,7 @@
 12. Right click `pla603_hero_union` folder, then:
     - Save Folder's Packages Textures (.png).
     - Save Folder's Packages Models.
-    - Save Folder's Packages Animations.
+    - Save Folder's Packages Animations. (Optional, if you want to load animations on blender.)
 13. (NX) On the Top Bar click on `Settings`.
 14. In the Side Bar change Mesh Format to glTF 2.0 (binary)
 15. Right click `pla603_hero_union` folder, then:
